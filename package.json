@@ -20,7 +20,7 @@
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
   "scripts": {
-    "lint": "tsc --noEmit && eslint .",
+    "lint": "bun check && eslint .",
     "lint:format": "bun fmt --check",
     "format": "bun fmt",
     "build:esm": "tsc -p tsconfig.esm.json",
@@ -31,13 +31,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "@types/statuses": "^2.0.6",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0",
     "http-status-codes": "^2.3.0",
     "statuses": "^2.0.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   }
 }
