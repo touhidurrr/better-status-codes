@@ -1,4 +1,4 @@
-# better-status-codes ![NPM](https://badgen.net/npm/v/better-status-codes?icon=npm) ![License](https://badgen.net/npm/license/better-status-codes) ![Downloads](https://badgen.net/npm/dw/better-status-codes)
+# better-status-codes ![NPM](https://badgen.net/npm/v/better-status-codes?icon=npm) ![License](https://badgen.net/npm/license/better-status-codes) ![Downloads](https://badgen.net/npm/dt/better-status-codes)
 
 A much better way to handle HTTP status codes in your applications.
 Zero dependencies, lightweight, and easy to use.
