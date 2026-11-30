@@ -1,6 +1,6 @@
 {
   "name": "better-status-codes",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "A much better way to handle HTTP status codes in your applications. Zero dependencies, batteries included.",
   "homepage": "https://github.com/touhidurrr/better-status-codes#readme",
   "bugs": {
